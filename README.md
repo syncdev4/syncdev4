@@ -1,17 +1,26 @@
-## Hi there 👋
+# Hey, I'm Caleb 👋
 
-<!--
-**syncdev4/syncdev4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-[![](https://skillicons.dev/icons?i=js,html,css,cpp,c,cs,figma,react,vscode,visualstudio,windows,python,blender&theme=dark)]()
+## What I'm Into
+
+- **Web Development** — React, JavaScript, HTML/CSS
+- **Desktop Apps** — C#, WPF, .NET
+- **Game Development** — C++, Blender
+- **Design** — Figma for UI/UX mockups
+
+## Tech Stack
+
+![JavaScript](https://skillicons.dev/icons?i=js&theme=dark)
+![HTML](https://skillicons.dev/icons?i=html&theme=dark)
+![CSS](https://skillicons.dev/icons?i=css&theme=dark)
+![React](https://skillicons.dev/icons?i=react&theme=dark)
+![C#](https://skillicons.dev/icons?i=cs&theme=dark)
+![C++](https://skillicons.dev/icons?i=cpp&theme=dark)
+![C](https://skillicons.dev/icons?i=c&theme=dark)
+![Python](https://skillicons.dev/icons?i=python&theme=dark)
+![Blender](https://skillicons.dev/icons?i=blender&theme=dark)
+![Figma](https://skillicons.dev/icons?i=figma&theme=dark)
+![VS Code](https://skillicons.dev/icons?i=vscode&theme=dark)
+![Visual Studio](https://skillicons.dev/icons?i=visualstudio&theme=dark)
+![Windows](https://skillicons.dev/icons?i=windows&theme=dark)
